@@ -1,6 +1,6 @@
-A `before_script` script is just normal Bash shell script located in the same folder with the function program file, you may use the `before_script` to:
+A `before_script` is just a normal Bash shell script located in the same folder with the function program file, you may use the `before_script` to:
 * do some preparation or set up environment before running the function program
-* install dependencies for those languages that we haven't supported dependency installation at present
+* install dependencies for those languages that we haven't supported dependency installation currently
 
 The only point you should care is the before_script's name, it is the name of the function program file appended a `.sh` suffix. For example, if there's a function program file named `func.py`, its corresponding before_script's name should be `func.py.sh`. 
 
