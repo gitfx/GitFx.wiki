@@ -7,13 +7,13 @@ So we provide a header rewrite service, which returns an `application/json` head
 Fox example, here's a raw url of the file:
 
 ```
-https://raw.githubusercontent.com/gitx-io/ActionServerless/master/README.md
+https://raw.githubusercontent.com/gitx-io/GitFx/master/test/result/python.json
 ```
 
 its corresponding header-rewritten url should be:
 
 ```
-https://gitx.io/j/gitx-io/ActionServerless/master/README.md
+https://gitx.io/j/gitx-io/GitFx/master/test/result/python.json
 ```
 
 just use `gitx.io/j/` to replace the `raw.githubusercontent.com/` segment.
