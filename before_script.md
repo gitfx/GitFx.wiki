@@ -6,4 +6,8 @@ The only point you should care is the before_script's name, it is the name of th
 
 You can find a test case example [here](https://github.com/gitx-io/GitFx/blob/master/test/func_examples/test_before_script.py.sh). The script `test_before_script.py.sh` is a `before_script` for the function program [test_before_script.py](https://github.com/gitx-io/GitFx/blob/master/test/func_examples/test_before_script.py). We just use these two programs to test the `before_script` feature.
 
-We also support Bash to create a serverless service, [see here](https://github.com/gitx-io/GitFx/blob/master/test/func_examples/function.sh). But it's unnecessary to write an additional `before_script` for Bash functions, you can just write all of it in the function code. Even you wrote a `before_script` for Bash functions, it won't be executed.
+We also support Bash to create a Serverless service, [see here](https://github.com/gitx-io/GitFx/blob/master/test/func_examples/function.sh). But it's unnecessary to write an additional `before_script` for Bash functions, you can just write all of it in the function code. Even you wrote a `before_script` for Bash functions, it won't be executed.
+
+Note: 
+1. run `chmod +x <before_script>` to make executable
+2. add `#!/bin/sh` at first line
