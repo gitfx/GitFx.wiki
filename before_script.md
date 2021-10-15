@@ -9,5 +9,5 @@ You can find a test case example [here](https://github.com/gitx-io/GitFx/blob/ma
 We also support Bash to create a Serverless service, [see here](https://github.com/gitx-io/GitFx/blob/master/test/func_examples/function.sh). But it's unnecessary to write an additional `before_script` for Bash functions, you can just write all of it in the function code. Even you wrote a `before_script` for Bash functions, it won't be executed.
 
 **Note:** 
-1. run `chmod +x <before_script>` to make executable
+1. run `chmod +x <before_script>` to make it executable
 2. add `#!/bin/sh` at first line
